@@ -16,6 +16,12 @@ Beaucoup de gens la cherchent : **lancez YouTube, une récitation du Coran ou un
 - Paramètres → Touches de la télécommande → choisissez le bouton pour **Écran noir** (par exemple INFO).
 - Activez une fois le service d'accessibilité DarTV (Paramètres → Accessibilité). Sur Android 14, si le bouton est grisé après l'installation : Infos de l'appli → ⋮ → *Autoriser les paramètres restreints*.
 
+### À quoi ça ressemble
+
+> 🔊 Le son continue &nbsp;·&nbsp; ⬛ L'image est complètement noire &nbsp;·&nbsp; 🔘 Le même bouton ou Retour la rend
+
+Votre vidéo YouTube, récitation du Coran ou podcast continue normalement. Seule l'image s'éteint, la pièce reste dans le noir.
+
 ## Fond vidéo qui sait se faire oublier
 
 Choisissez un fond vidéo dans la bibliothèque intégrée (feu de camp, cheminée, coucher de soleil, d'autres à venir) ou utilisez le vôtre. **Après 20, 30 ou 60 secondes, les applications et les widgets s'estompent** pour profiter de la vidéo, et reviennent dès que vous touchez la télécommande. Vous réglez le délai et le niveau d'estompage. Le texte passe automatiquement en blanc ou noir pour rester lisible.
@@ -33,6 +39,36 @@ Choisissez un fond vidéo dans la bibliothèque intégrée (feu de camp, chemin�
 - **Mises à jour dans l'appli** : DarTV vous prévient et installe la nouvelle version.
 - **Langues** : English, Français, العربية.
 - **Léger** : moins de 2 Mo, sans compte, sans publicité, sans suivi. Internet sert uniquement à la météo, aux heures de prière, aux matchs, à la bibliothèque vidéo et aux mises à jour.
+
+## FAQ
+
+**Le bouton d'écran noir ne fait rien après l'installation.**
+Activez le service d'accessibilité DarTV (Paramètres → Accessibilité → DarTV). Sur Android 14, s'il est grisé : Infos de l'appli → ⋮ → *Autoriser les paramètres restreints*, puis réessayez. Après une mise à jour, vérifiez qu'il est toujours activé.
+
+**Comment mettre à jour ?**
+DarTV vous prévient quand une nouvelle version sort. Vous pouvez aussi ouvrir Paramètres → À propos du lanceur → Rechercher des mises à jour.
+
+**J'ai réinstallé l'appli et perdu mes réglages.**
+Avant de réinstaller, utilisez Paramètres → Sauvegarde et réinitialisation → Sauvegarder les réglages dans un fichier. Après la réinstallation, choisissez Restaurer les réglages depuis un fichier et sélectionnez-le.
+
+**Le fond vidéo n'a pas de son. Est-ce un bug ?**
+Non. Les vidéos prêtes à l'emploi sont muettes volontairement, pour une boucle fluide.
+
+**Est-ce sûr ? À quoi accède-t-elle ?**
+Pas de compte, pas de publicité, pas de suivi. Internet sert uniquement à la météo, aux heures de prière, aux matchs, à la bibliothèque vidéo et aux mises à jour. Chaque version a un SHA-256 à comparer avec votre téléchargement.
+
+**Quels téléviseurs ?**
+Android TV et Google TV, Android 8.0 ou plus récent. Testé sur un téléviseur TCL sous Android 14.
+
+## Nouveautés
+
+- **1.74 :** dans « À propos », Droite saute directement à Enregistrer ; les mises à jour viennent maintenant du dépôt public DarTV.
+- **1.73 :** fonds bleu nuit et bordeaux plus nets (bleu nuit par défaut) ; message de mise à jour clair avec version et taille ; SHA-256 pour chaque téléchargement.
+- **1.7x :** fonds vidéo en boucle fluide, couleur du texte auto/blanc/noir, rappel de mise à jour chaque minute avec report de 60 minutes.
+
+## Contact et problèmes
+
+Un bug ou une idée ? [Ouvrez un ticket](https://github.com/raouf-djebali-41/DarTV/issues). Indiquez votre téléviseur et la version d'Android. Ne publiez pas de données personnelles (ville, nom du Wi-Fi).
 
 ## Sources des données et avertissement
 
