@@ -1,0 +1,23 @@
+[
+  {
+    "file": "dartv-campfire.mp4",
+    "thumb": "dartv-campfire.jpg",
+    "title": "Winter campfire",
+    "title_fr": "Feu de camp d'hiver",
+    "title_ar": "نار المخيم الشتوية"
+  },
+  {
+    "file": "dartv-fireplace.mp4",
+    "thumb": "dartv-fireplace.jpg",
+    "title": "Stone fireplace",
+    "title_fr": "Cheminée en pierre",
+    "title_ar": "موقد حجري دافئ"
+  },
+  {
+    "file": "dartv-sunset.mp4",
+    "thumb": "dartv-sunset.jpg",
+    "title": "Golden sunset fireplace",
+    "title_fr": "Cheminée au coucher du soleil",
+    "title_ar": "موقد عند غروب الشمس"
+  }
+]
