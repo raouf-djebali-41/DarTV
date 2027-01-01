@@ -9,6 +9,8 @@
 
 **[Download the latest DarTV.apk](https://github.com/raouf-djebali-41/DarTV/releases/latest)** (Assets → `DarTV.apk`), then install it on your Android TV (for example with the *Downloader* app or a USB stick) and allow "unknown sources". Android TV / Google TV 8.0 or newer.
 
+**Downloader code: `9193506`** (enter it in the *Downloader* app to get the latest version).
+
 ## Black screen: for YouTube, Quran and sleep
 
 Many people need this one: **play YouTube, a Quran recitation or a podcast and turn the picture off with one remote button.** The sound keeps playing while the screen goes fully black, so the TV light does not bother you at night. Press **the same button again, or Back**, to bring the picture back.

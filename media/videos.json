@@ -19,5 +19,47 @@
     "title": "Golden sunset fireplace",
     "title_fr": "Cheminée au coucher du soleil",
     "title_ar": "موقد عند غروب الشمس"
+  },
+  {
+    "file": "dartv-lake-porch.mp4",
+    "thumb": "dartv-lake-porch.jpg",
+    "title": "Lake porch at sunset",
+    "title_fr": "Terrasse au bord du lac",
+    "title_ar": "شرفة على البحيرة عند الغروب"
+  },
+  {
+    "file": "dartv-snow-cabin.mp4",
+    "thumb": "dartv-snow-cabin.jpg",
+    "title": "Snowy night cabin",
+    "title_fr": "Chalet sous la neige",
+    "title_ar": "كوخ في ليلة ثلجية"
+  },
+  {
+    "file": "dartv-dubai-rain.mp4",
+    "thumb": "dartv-dubai-rain.jpg",
+    "title": "Rainy night in Dubai",
+    "title_fr": "Nuit pluvieuse à Dubaï",
+    "title_ar": "ليلة ممطرة في دبي"
+  },
+  {
+    "file": "dartv-rain-lake.mp4",
+    "thumb": "dartv-rain-lake.jpg",
+    "title": "Rain on the lake",
+    "title_fr": "Pluie sur le lac",
+    "title_ar": "مطر على البحيرة"
+  },
+  {
+    "file": "dartv-beach.mp4",
+    "thumb": "dartv-beach.jpg",
+    "title": "Seaside sunset",
+    "title_fr": "Coucher de soleil en bord de mer",
+    "title_ar": "غروب على شاطئ البحر"
+  },
+  {
+    "file": "dartv-forest-cabin.mp4",
+    "thumb": "dartv-forest-cabin.jpg",
+    "title": "Cozy forest cabin",
+    "title_fr": "Chalet douillet en forêt",
+    "title_ar": "كوخ دافئ في الغابة"
   }
 ]

@@ -9,6 +9,8 @@
 
 **[Télécharger la dernière version DarTV.apk](https://github.com/raouf-djebali-41/DarTV/releases/latest)** (Assets → `DarTV.apk`), puis installez-la sur votre Android TV (par exemple avec l'application *Downloader* ou une clé USB) en autorisant les « sources inconnues ». Android TV / Google TV 8.0 ou plus récent.
 
+**Code Downloader : `9193506`** (saisissez-le dans l'application *Downloader* pour obtenir la dernière version).
+
 ## Écran noir : pour YouTube, le Coran et le sommeil
 
 Beaucoup de gens la cherchent : **lancez YouTube, une récitation du Coran ou un podcast et éteignez l'image d'un seul bouton de la télécommande.** Le son continue pendant que l'écran devient entièrement noir, la lumière du téléviseur ne vous gêne plus la nuit. Appuyez de nouveau **sur le même bouton, ou sur Retour**, pour rendre l'image.
