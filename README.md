@@ -4,6 +4,7 @@
 
 <p align="center"><img src="docs/dartv/home-video.jpg" width="49%" alt="DarTV"> <img src="docs/dartv/home-fade.jpg" width="49%" alt="DarTV"></p>
 <p align="center"><img src="docs/dartv/home-burgundy.jpg" width="32%" alt="DarTV"> <img src="docs/dartv/weather.jpg" width="32%" alt="DarTV"> <img src="docs/dartv/settings.jpg" width="32%" alt="DarTV"></p>
+<p align="center"><img src="docs/dartv/tv-status.jpg" width="49%" alt="DarTV"> <img src="docs/dartv/open-apps.jpg" width="49%" alt="DarTV"></p>
 
 ## Download
 
